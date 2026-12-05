@@ -10,10 +10,9 @@
 
 | Product | What it is | Status |
 | --- | --- | --- |
-| **[SiteDNA](https://mt24learning.github.io/SiteDNA/)** | A Chrome extension that reads the design DNA of any website: colors, fonts, images, a consistency and WCAG contrast audit, and design tokens. Free, with a one-time PRO upgrade. | In review on the Chrome Web Store |
 | **Deepfolio** | A free, open-source offline vault for Android and desktop. Passwords, cards, IDs, CVs and documents stay encrypted on your device. | In development |
 
-More apps and extensions will join this list. Each one follows the same rule: your data stays yours.
+More apps will join this list. Each one follows the same rule: your data stays yours.
 
 ### Learning
 
