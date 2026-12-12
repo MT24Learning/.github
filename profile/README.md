@@ -2,11 +2,21 @@
   <img src="https://raw.githubusercontent.com/MT24Learning/.github/main/profile/assets/mt24-learning-banner.png" width="100%" alt="MT24 Learning — privacy-first software and open learning">
 </p>
 
-<p align="center"><b>Privacy-first software and open learning by Mohammed Tahri (MT24).</b></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MT24Learning/.github/main/profile/assets/tagline-dark.svg">
+    <img src="https://raw.githubusercontent.com/MT24Learning/.github/main/profile/assets/tagline-light.svg" width="703" alt="Privacy-first software and open learning by Mohammed Tahri (MT24).">
+  </picture>
+</p>
 
 ---
 
-### Software
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MT24Learning/.github/main/profile/assets/heading-software-dark.svg">
+    <img src="https://raw.githubusercontent.com/MT24Learning/.github/main/profile/assets/heading-software-light.svg" width="106" alt="Software">
+  </picture>
+</h3>
 
 | Product | What it is | Status |
 | --- | --- | --- |
@@ -15,19 +25,34 @@
 
 More apps will join this list. Each one follows the same rule: your data stays yours.
 
-### Learning
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MT24Learning/.github/main/profile/assets/heading-learning-dark.svg">
+    <img src="https://raw.githubusercontent.com/MT24Learning/.github/main/profile/assets/heading-learning-light.svg" width="107" alt="Learning">
+  </picture>
+</h3>
 
 **[Knowledge Sprint Series](https://github.com/MT24Learning/knowledge-sprint-series)** — a free visual learning series, published sprint by sprint. Every completed phase is archived with a citable DOI in the [MT24 Learning community on Zenodo](https://zenodo.org/communities/mt24-learning).
 
 *The empty set — where every proof begins.*
 
-### How we work
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MT24Learning/.github/main/profile/assets/heading-how-we-work-dark.svg">
+    <img src="https://raw.githubusercontent.com/MT24Learning/.github/main/profile/assets/heading-how-we-work-light.svg" width="166" alt="How we work">
+  </picture>
+</h3>
 
 - Your data stays on your device.
 - Small, focused tools that do one job well.
 - Learning in the open, archived and citable.
 
-### Contact
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MT24Learning/.github/main/profile/assets/heading-contact-dark.svg">
+    <img src="https://raw.githubusercontent.com/MT24Learning/.github/main/profile/assets/heading-contact-light.svg" width="93" alt="Contact">
+  </picture>
+</h3>
 
 Support: mt24learning.support@gmail.com  
 [LinkedIn](https://www.linkedin.com/in/mohammed-tahri24) · [X](https://x.com/MohammedTahri24) · [Bluesky](https://bsky.app/profile/mohammedtahri.bsky.social)
