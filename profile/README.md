@@ -10,6 +10,7 @@
 
 | Product | What it is | Status |
 | --- | --- | --- |
+| **[Public Sector Automation](https://mt24learning.github.io/public-sector-automation/)** | Two free, open-source offline tools for Moroccan local authorities: seasonal payroll dossiers and municipal invoicing. A day of paperwork done in about ten minutes, exact to the centime. Runs from a USB stick in Chrome, with no server. | In daily use |
 | **Deepfolio** | A free, open-source offline vault for Android and desktop. Passwords, cards, IDs, CVs and documents stay encrypted on your device. | In development |
 
 More apps will join this list. Each one follows the same rule: your data stays yours.
