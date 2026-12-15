@@ -21,6 +21,7 @@
 | Product | What it is | Status |
 | --- | --- | --- |
 | **[Public Sector Automation](https://mt24learning.github.io/public-sector-automation/)** | Two free, open-source offline tools for Moroccan local authorities: seasonal payroll dossiers and municipal invoicing. A day of paperwork done in about ten minutes, exact to the centime. Runs from a USB stick in Chrome, with no server. | In&nbsp;daily&nbsp;use |
+| **[Touch POS](https://mt24learning.github.io/offline-touch-pos/)** | A free, open-source offline till for small cafés. A touchscreen page in Chrome and a 6 MB companion program print the receipts, write the daily PDF report and keep the backups, with no internet and no database server. | In&nbsp;daily&nbsp;use |
 | **Deepfolio** | A free, open-source offline vault for Android and desktop. Passwords, cards, IDs, CVs and documents stay encrypted on your device. | In&nbsp;development |
 
 More apps will join this list. Each one follows the same rule: your data stays yours.
